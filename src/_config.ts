@@ -200,7 +200,6 @@ export function createPreset(
  */
 function doesGitRepoContainFile(filePath: string, repoPath = process.cwd()) {
   try {
-    // eslint-disable-next-line sonarjs/os-command
     execSync(`git cat-file -e HEAD:${filePath}`, {
       cwd: repoPath,
       stdio: "ignore",

@@ -91,7 +91,6 @@ describe("config", () => {
 
     test("restores process.env.GITHUB_SHA from the PR's live merge_commit_sha so npm provenance matches the OIDC-attested digest", async () => {
       process.env.GITHUB_EVENT_NAME = "pull_request";
-      // eslint-disable-next-line sonarjs/publicly-writable-directories -- readFileSync is mocked, no real I/O
       process.env.GITHUB_EVENT_PATH = "/tmp/event.json";
       process.env.GITHUB_REPOSITORY = "open-turo/semantic-release-config";
       process.env.GITHUB_TOKEN = "test-token";
@@ -141,7 +140,6 @@ describe("config", () => {
 
     test("leaves process.env.GITHUB_SHA untouched when the GitHub API call fails", async () => {
       process.env.GITHUB_EVENT_NAME = "pull_request";
-      // eslint-disable-next-line sonarjs/publicly-writable-directories -- readFileSync is mocked, no real I/O
       process.env.GITHUB_EVENT_PATH = "/tmp/event.json";
       process.env.GITHUB_REPOSITORY = "open-turo/semantic-release-config";
       process.env.GITHUB_TOKEN = "test-token";

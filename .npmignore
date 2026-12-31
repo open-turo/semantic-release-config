@@ -1,1 +1,2 @@
-eslint.config.mjs
+oxlint.config.ts
+.oxfmtrc.json
